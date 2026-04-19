@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b86cb0b3.css",
+    "main.js": "/static/js/main.8c1947ba.js",
+    "static/media/guard.png": "/static/media/guard.c66389fc6defbcbe5e6c.png",
+    "static/media/security_team.png": "/static/media/security_team.ff97aecdb70e5a37a05c.png",
+    "static/media/logo.jpeg": "/static/media/logo.da42d375f43e4ce03cfd.jpeg",
+    "index.html": "/index.html",
+    "main.b86cb0b3.css.map": "/static/css/main.b86cb0b3.css.map",
+    "main.8c1947ba.js.map": "/static/js/main.8c1947ba.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b86cb0b3.css",
+    "static/js/main.8c1947ba.js"
+  ]
+}

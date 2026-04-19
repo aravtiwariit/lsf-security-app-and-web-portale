@@ -1,0 +1,13 @@
+{
+  "short_name": "LVSF",
+  "name": "Lakshya Vidhee Security Force",
+  "icons": [
+    { "src": "logo.jpeg", "sizes": "192x192", "type": "image/jpeg" },
+    { "src": "logo.jpeg", "sizes": "512x512", "type": "image/jpeg" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a1a2e",
+  "background_color": "#0f0f23",
+  "orientation": "portrait"
+}
